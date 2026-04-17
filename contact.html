@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Artisan Charpentier</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Artisan Charpentier</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="conception.html">Conception</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="contact.html" class="cta-button nav-cta">Devis Gratuit</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact</h1>
+                <p>Une question ? Une demande de devis ? Contactez-nous.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container contact-grid">
+
+                <div class="contact-info">
+                    <h3>Nos Coordonnées</h3>
+                    <p>
+                        <strong>Artisan Charpentier</strong><br>
+                        Rue de l'Artisanat<br>
+                        85000 La Roche-sur-Yon
+                    </p>
+                    <p>
+                        <i class="fas fa-phone"></i> 02 51 00 00 00
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> contact@artisan-charpentier.fr
+                    </p>
+
+                    <h3>Nous trouver</h3>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10915.20786520379!2d-1.4429737!3d46.7020821!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x6a0a049f53e6642!2sSARL+MORISSET!5e0!3m2!1sfr!2sfr!4v1490278184459"
+                            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Nous écrire</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Envoyer</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Artisan Charpentier. Tous droits réservés.</p>
+            <p>Conçu avec ❤️ (et du bon bois)</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
